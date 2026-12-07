@@ -25,8 +25,8 @@ overrides:
   # and 1.16.1 has GHSA-mrwp-f3q8-3g9p.
   follow-redirects: ^1.16.2
   # eslint and @typescript-eslint still want minimatch 10 (GHSA-g3hv-75wg-m249).
-  minimatch@^10.0.0: 11.0.8
-  minimatch@>=11.0.0 <11.0.8: 11.0.8
+  minimatch@^10.0.0: 11.0.10
+  minimatch@>=11.0.0 <11.0.10: 11.0.10
   cross-spawn@>=7.0.0 <7.1.0: 7.1.0
   ws@>=8.0.0 <8.23.0: 8.23.0
 
