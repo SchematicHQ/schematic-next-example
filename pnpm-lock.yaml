@@ -24,8 +24,8 @@ importers:
         specifier: ^7.2.1
         version: 7.8.2(next@16.4.5(@babel/core@7.29.7)(@types/node@24.13.3)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@schematichq/schematic-components':
-        specifier: ^2.40.0
-        version: 2.40.0(@schematichq/schematic-react@1.20.0(react@19.2.8))(@stripe/react-stripe-js@5.6.1(@stripe/stripe-js@9.17.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@stripe/stripe-js@9.17.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(typescript@6.0.3)
+        specifier: ^2.41.0
+        version: 2.41.0(@schematichq/schematic-react@1.20.0(react@19.2.8))(@stripe/react-stripe-js@5.6.1(@stripe/stripe-js@9.17.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@stripe/stripe-js@9.17.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(typescript@6.0.3)
       '@schematichq/schematic-react':
         specifier: ^1.20.0
         version: 1.20.0(react@19.2.8)
@@ -537,10 +537,10 @@ packages:
   '@rtsao/scc@1.1.0':
     resolution: {integrity: sha512-zt6OdqaDoOnJ1ZYsCYGt9YmWzDXl4vQdKTyJev62gFhRGKdx7mcT54V9KIjg+d2wi9EXsPvAPKe7i7WjfVWB8g==}
 
-  '@schematichq/schematic-components@2.40.0':
-    resolution: {integrity: sha512-jxlt0AnIkhsMJyaaK7r01LVJCfTuc56HeNqC4WxzcpaxWGdMAMlM2jTts588Nkd65uol/7AwV24klGdnMGDD5w==}
+  '@schematichq/schematic-components@2.41.0':
+    resolution: {integrity: sha512-Nk1pXaOnMCbFeTLz8Y57llKfGA1/iQDF+HGarzrXrWii4JgrZWwl4vP5NjIxVwfWPtHQ4TTSWTnKdw7uw3rNmw==}
     peerDependencies:
-      '@schematichq/schematic-react': ^1.20.0
+      '@schematichq/schematic-react': ^1.21.0
       '@stripe/react-stripe-js': '>=3'
       '@stripe/stripe-js': '>=4'
       react: '>=18'
@@ -2121,6 +2121,22 @@ packages:
       react-native:
         optional: true
 
+  styled-components@6.7.0:
+    resolution: {integrity: sha512-bXQPHHWVSyNtLfCd8GM4yg4i5Cq+y7pDuj5gs/hm5+3vQ3G4QieAQ9QybKl4p1THR3qqEiDa/w4kqVDjZ/sO5Q==}
+    engines: {node: '>= 16'}
+    peerDependencies:
+      css-to-react-native: '>= 3.2.0'
+      react: '>= 16.8.0'
+      react-dom: '>= 16.8.0'
+      react-native: '>= 0.68.0'
+    peerDependenciesMeta:
+      css-to-react-native:
+        optional: true
+      react-dom:
+        optional: true
+      react-native:
+        optional: true
+
   styled-jsx@5.1.6:
     resolution: {integrity: sha512-qSVyDTeMotdvQYoHWLNGwRFJHC+i+ZvdBRYosOFgC+Wg1vx4frN2/RG/NA7SYqqvKNLf39P2LSRA2pu6n0XYZA==}
     engines: {node: '>= 12.0.0'}
@@ -2691,7 +2707,7 @@ snapshots:
 
   '@rtsao/scc@1.1.0': {}
 
-  '@schematichq/schematic-components@2.40.0(@schematichq/schematic-react@1.20.0(react@19.2.8))(@stripe/react-stripe-js@5.6.1(@stripe/stripe-js@9.17.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@stripe/stripe-js@9.17.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(typescript@6.0.3)':
+  '@schematichq/schematic-components@2.41.0(@schematichq/schematic-react@1.20.0(react@19.2.8))(@stripe/react-stripe-js@5.6.1(@stripe/stripe-js@9.17.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@stripe/stripe-js@9.17.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(typescript@6.0.3)':
     dependencies:
       '@schematichq/schematic-icons': 0.8.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@stripe/react-stripe-js': 5.6.1(@stripe/stripe-js@9.17.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -2701,7 +2717,7 @@ snapshots:
       pako: 3.0.3
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
-      styled-components: 6.6.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      styled-components: 6.7.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       uuid: 14.0.3
     optionalDependencies:
       '@schematichq/schematic-react': 1.20.0(react@19.2.8)
@@ -4444,6 +4460,16 @@ snapshots:
   strip-bom@3.0.0: {}
 
   styled-components@6.6.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8):
+    dependencies:
+      '@emotion/is-prop-valid': 1.4.0
+      '@types/stylis': 4.2.7
+      csstype: 3.2.3
+      react: 19.2.8
+      stylis: 4.3.6
+    optionalDependencies:
+      react-dom: 19.2.8(react@19.2.8)
+
+  styled-components@6.7.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8):
     dependencies:
       '@emotion/is-prop-valid': 1.4.0
       '@types/stylis': 4.2.7
