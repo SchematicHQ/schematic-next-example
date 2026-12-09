@@ -24,8 +24,8 @@ importers:
         specifier: ^7.2.1
         version: 7.8.2(next@16.4.5(@babel/core@7.29.7)(@types/node@24.13.3)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@schematichq/schematic-components':
-        specifier: ^2.42.0
-        version: 2.42.0(@schematichq/schematic-react@1.22.0(react@19.2.8))(@stripe/react-stripe-js@5.6.1(@stripe/stripe-js@9.17.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@stripe/stripe-js@9.17.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(typescript@6.0.3)
+        specifier: ^2.43.0
+        version: 2.43.0(@schematichq/schematic-react@1.22.0(react@19.2.8))(@stripe/react-stripe-js@5.6.1(@stripe/stripe-js@9.17.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@stripe/stripe-js@9.17.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(typescript@6.0.3)
       '@schematichq/schematic-react':
         specifier: ^1.22.0
         version: 1.22.0(react@19.2.8)
@@ -537,10 +537,10 @@ packages:
   '@rtsao/scc@1.1.0':
     resolution: {integrity: sha512-zt6OdqaDoOnJ1ZYsCYGt9YmWzDXl4vQdKTyJev62gFhRGKdx7mcT54V9KIjg+d2wi9EXsPvAPKe7i7WjfVWB8g==}
 
-  '@schematichq/schematic-components@2.42.0':
-    resolution: {integrity: sha512-WVUZPSi0IIMR+VTBdqb7RCVUKUHk/Tkf9q/TIZM5xbxOerzOJC2yHmJyDbczphxsjoI0dVNHHoFrojcoSPFYTQ==}
+  '@schematichq/schematic-components@2.43.0':
+    resolution: {integrity: sha512-Nm3ZN0sK2L3FaVuo7mchHaI7GO1x8dkOhQZITJPn47ZH1h/eNM9XmyWBkFFbM+hk1oSoQaxoOpPIRdeS1ox7vQ==}
     peerDependencies:
-      '@schematichq/schematic-react': ^1.21.0
+      '@schematichq/schematic-react': ^1.22.1
       '@stripe/react-stripe-js': '>=3'
       '@stripe/stripe-js': '>=4'
       react: '>=18'
@@ -2691,7 +2691,7 @@ snapshots:
 
   '@rtsao/scc@1.1.0': {}
 
-  '@schematichq/schematic-components@2.42.0(@schematichq/schematic-react@1.22.0(react@19.2.8))(@stripe/react-stripe-js@5.6.1(@stripe/stripe-js@9.17.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@stripe/stripe-js@9.17.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(typescript@6.0.3)':
+  '@schematichq/schematic-components@2.43.0(@schematichq/schematic-react@1.22.0(react@19.2.8))(@stripe/react-stripe-js@5.6.1(@stripe/stripe-js@9.17.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@stripe/stripe-js@9.17.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(typescript@6.0.3)':
     dependencies:
       '@schematichq/schematic-icons': 0.8.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@stripe/react-stripe-js': 5.6.1(@stripe/stripe-js@9.17.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
